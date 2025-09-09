@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta charset="viewport"content="width=device-width,initial-scale=1.0">
+    <tittle>ENVIRONMENTAL AWARENESS SURVEY<br><br></tittle>
+ </head>
+ <body>
+    <main>
+        <h1>Environmental Awareness survey</h1>
+       <form action=""method="post">
+        <fieldset>
+            <legend>personal information</legend>
+            first name:<input type="text" first name="name"required="true"><br><br>
+            last name:<input type="text"last name="name"requierd="true"><br><br>
+            date of birth:<input type="date"date name="dob" required="true"><br><br>
+            Age:<input type="number"age number="age" required="true"><br><br>
+            <h2 style="text-align:left;">Gender</h2>
+            <form style="text-align:left">
+            </label>
+                    <input type="radio"name="gender" value="male">male</label><br>
+                    <label>
+                        <input type="radio" name="gender" value="female">female</label><br>
+
+                        <label for="resume">upload resume:</label>
+                    <input type="file" id="resume" name="resume" accept="pdf,. doc,.docx"><br><br></fieldset>
+
+                    <fieldset>
+                <legend>contact and adress information</legend>
+                Email Adress:<input type="email"name="email" required="true"><br><br>
+                phone number:<input type="tel "name="phone"><br><br>
+                Personal website:<input type="url" name="website"><br><br>
+                Street adress:<input type="text" name="adress"><br><br>
+                City:<input type="text"name="city"><br><br>
+            Country:<select name="contry">
+                <option value="">select country</option>
+                <option value="KENYA">KENYA</option>
+                <option value="USA">USA</option>
+                <option value="UK">UK</option>
+            </select><br><br>
+            ZIP/Postal code=<input type="text"name="postal"><br><br>
+            Preferred contact time:<input type="time" name="contact time"><br><br>
+             </fieldset>
+             <fieldset>
+                <legend>preferred and intrest</legend>
+                favourite color:<input type="color" name="favorite_color"><br><br>
+                Experience level(1-9):<input type="range" name="Experience" min="1"max="9"><br><br>
+                Availabel week:<input type="week" name="available_week"><br><br>
+                Search key words=<input type="search" name="key words"><br><br>
+                <fieldset>
+                    <legend>interest(select all that apply) </legend>
+                    <label><input type="checkbox" name="interest" value="BIODIVERSITY">BIODIVERSITY CONSERVATION</label><br>
+                    <label><input type="checkbox" name="interest" value="CLMATE_CHANGE">CLIMATE CHANGE</label><br>
+                    <label><input type="checkbox" name="interest" value="WASTE-MANAGEMENT">WASTE MANGEMENT</label><br>
+                    <label><input type="checkbox"  name="interest" value="RENEWABLE_ENERGY"> RENEWABLE ENERGY</label><br>
+                    <label><input type="checkbox" name="interest" value="WATER CONSERVATION">WATER CONSERVATION</label><br>
+
+                    Education level:<select name="education level">
+                        <option value="">select education level</option>
+                        <option value="DIPLOMA">DIPLOMA</option>
+                        <option value=" BACHELOR">BACHELOR</option>
+                        <option value="MASTER'S DEGREE"> MASTER'S DEGREE</option>
+                        <option value="PHD">PHD</option>
+                     </select><br><br>
+                     <label for="password">create password:</label>
+                     <input type="password"id ="pasword" name="password" required><br><br>
+                     <label for="confirm pasword">confirm password</label>
+                     <input type="confirm password" id="confirm password" name="confirm password"required>
+                    </fieldset>
+             <fieldset>
+                <legend>feedback and additional information</legend>
+               <label for="about">tell us more about yourself:</label><br>
+    <textarea id="about" name="about"rows="4" cols="50" placeholder="share your background interest,or anything you would like"></textarea>
+             </fieldset>
+             <fieldset>
+             <legend>registration <details></details></legend>
+    <label for="Regdate">registration date:</label>
+    <input type="date" id="regdate" name="regdate"required><br>
+    <label for="Regtime"> registration time:</label>
+    <input type="time" id="regtime" name="regtime"required><br>
+    <label for="source">how did you hear about us?</label><br>
+    <select id="source" name="source" required>
+        <option value="">select source</option>
+        <option value="friend">friend/family</option>
+        <option value="website">website</option>
+        <option value="advertisement">advertisement</option>
+        <option value="social">social media</option>
+    </select><br>
+    <label for="resume">upload resume:</label>
+    <input type="file" id="resume" name="resume" accept="pdf,.docx"><br>"
+    <label>
+        <input type="checkbox" name="newsletter" value="yes">subscribe to our newsletter</label><br>
+        <label>
+            <input type=" checkbox" name="terms" required>
+            I agree to the <a href="">terms and conditions</a> </label><br>
+            <label>
+                <input type="checkbox" name="privacy"required>
+                I agree to the <a href="">privacy</a>
+            </label>
+             </fieldset>
+             <br>
+             <input type="submit" value="register">
+             <input type="reset" value="clear form"></form>
+            </main>
+         </body>
+         </html>
